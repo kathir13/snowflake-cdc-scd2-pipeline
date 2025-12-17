@@ -1,0 +1,5 @@
+order_id,customer_id,order_amount,order_status,order_date,updated_at
+5001,101,150.50,Completed,2024-01-05,2024-01-05 12:00:00
+5002,102,200.00,Completed,2024-01-06,2024-01-06 14:30:00
+5003,101,50.00,Processing,2024-01-07,2024-01-07 10:00:00
+5004,103,99.99,Completed,2024-01-07,2024-01-07 15:45:00
